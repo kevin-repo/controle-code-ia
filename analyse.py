@@ -14,8 +14,7 @@ MODELES = ["gemini-flash-latest", "gemini-3.5-flash-lite"]
 # ✍️ EXERCICE 1 : remplace « À COMPLÉTER » par ta consigne pour Gemini.
 # Indique : son rôle, ce qu'il doit produire, la forme de la réponse, la langue.
 # Ne touche pas à la ligne {code} : c'est là que le code sera inséré.
-PROMPT = """
-Tu es un expert en revue de code Python. Analyse le code ci-dessous et réponds en français, en trois parties :
+PROMPT = """Tu es un expert en revue de code Python. Analyse le code ci-dessous et réponds en français, en trois parties :
 1. Les bugs détectés, avec une explication courte pour chacun.
 2. Les améliorations possibles, notamment concernant la lisibilité, les performances, la maintenabilité et le respect des bonnes pratiques Python.
 3. Le code corrigé, en proposant une version complète et fonctionnelle, avec une courte explication des principales modifications.
